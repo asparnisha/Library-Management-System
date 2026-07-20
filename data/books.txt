@@ -1,0 +1,17 @@
+1|9780134685991|Effective Java|Joshua Bloch|Programming|Addison-Wesley|2018|4|4|AVAILABLE
+2|9780596009205|Head First Design Patterns|Eric Freeman|Programming|O'Reilly|2004|3|3|AVAILABLE
+3|9780132350884|Clean Code|Robert C. Martin|Programming|Prentice Hall|2008|5|5|AVAILABLE
+4|9780201633610|Design Patterns|Erich Gamma|Programming|Addison-Wesley|1994|2|2|AVAILABLE
+5|9780262033848|Introduction to Algorithms|Thomas H. Cormen|Computer Science|MIT Press|2009|3|3|AVAILABLE
+6|9780131103627|The C Programming Language|Brian Kernighan|Programming|Prentice Hall|1988|4|4|AVAILABLE
+7|9780345391803|The Hitchhiker's Guide to the Galaxy|Douglas Adams|Fiction|Pan Books|1979|6|6|AVAILABLE
+8|9780061120084|To Kill a Mockingbird|Harper Lee|Fiction|J.B. Lippincott|1960|5|5|AVAILABLE
+9|9780141439518|Pride and Prejudice|Jane Austen|Fiction|T. Egerton|1813|4|4|AVAILABLE
+10|9780451524935|1984|George Orwell|Fiction|Secker & Warburg|1949|6|6|AVAILABLE
+11|9780072538632|Operating System Concepts|Abraham Silberschatz|Computer Science|Wiley|2004|3|3|AVAILABLE
+12|9780073523323|Computer Networking|James Kurose|Computer Science|Pearson|2012|2|2|AVAILABLE
+13|9780134494166|Clean Architecture|Robert C. Martin|Programming|Prentice Hall|2017|3|3|AVAILABLE
+14|9780596517748|JavaScript: The Good Parts|Douglas Crockford|Programming|O'Reilly|2008|4|4|AVAILABLE
+15|9780321751041|The Art of Computer Programming|Donald Knuth|Computer Science|Addison-Wesley|2011|2|2|AVAILABLE
+123|9781234567890|Java Programming|James Gosling|Programming|Oracle Press|2025|10|9|AVAILABLE
+124|1002|Data structures|Mark Allen|Computer Science|Pearson|2024|5|5|AVAILABLE
